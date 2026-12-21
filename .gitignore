@@ -1,0 +1,20 @@
+# Owner's own device dumps and derived images — kept OUT of version control.
+*.img
+lk_a.bin
+lk.bin
+lk_a_full.bin
+payload.bin
+cupcake-lk-payload.bin
+*.lk_b.bin
+generated/
+recovery-runs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# EXCEPT the stock LK images the owner chose to publish (SHA256SUMS.images
+# pins their hashes):
+!images/
+!images/**

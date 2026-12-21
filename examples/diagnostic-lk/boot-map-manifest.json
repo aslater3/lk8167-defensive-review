@@ -1,0 +1,31 @@
+{
+  "automatic_reboot": false,
+  "changed_byte_count": 20,
+  "edits": [
+    {
+      "entry": 2,
+      "first_lba": 6144,
+      "last_lba": 8191,
+      "new_name": "lk_stock",
+      "old_name": "lk_a"
+    },
+    {
+      "entry": 6,
+      "first_lba": 32768,
+      "last_lba": 34815,
+      "new_name": "lk_a",
+      "old_first_lba": 30720,
+      "old_last_lba": 51199,
+      "old_name": "unlock",
+      "preserved_kaeru_bytes_before_partition": 1048576
+    }
+  ],
+  "output": "./diagnostic_lk/build/lidar-diag-boot-gpt-34sectors.bin",
+  "output_bytes": 17408,
+  "output_sha256": "9fbb36f3a724b32d8404fe83f1e2dd2d0f9f6b623f03fc84d631f2a455a5bbe8",
+  "recovery_sha256": "3500c035a433ce1c649ed809a2a62d4f170d653c314cde765bef63fe1f9a2503",
+  "schema": "lidar-diagnostic-boot-map-v2",
+  "source": "./generated/stage1-expdb-as-unlock-gpt-34sectors.bin",
+  "source_bytes": 17408,
+  "source_sha256": "3500c035a433ce1c649ed809a2a62d4f170d653c314cde765bef63fe1f9a2503"
+}

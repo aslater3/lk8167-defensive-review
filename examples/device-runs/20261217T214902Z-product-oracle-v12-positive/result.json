@@ -1,0 +1,58 @@
+{
+  "identity": {
+    "usb": {
+      "vid_pid": "0bb4:0c01",
+      "serial": "<serial>",
+      "manufacturer": "MediaTek",
+      "usb_product": "Android",
+      "interface": 0,
+      "alternate": 0,
+      "interface_class": 255,
+      "interface_subclass": 66,
+      "interface_protocol": 3,
+      "ep_in": "0x81",
+      "ep_out": "0x1"
+    },
+    "product": "LIDAR",
+    "lk_build_desc": "8680deb-20220401_081552",
+    "unlock_status": "false"
+  },
+  "download": {
+    "request_status": "DATA",
+    "request_payload": "00000154",
+    "request_info": [],
+    "final_status": "OKAY",
+    "final_payload": "",
+    "final_info": []
+  },
+  "flash_command": "flash:unlock",
+  "flash_command_sent": true,
+  "get_status_count": 0,
+  "flash_response": {
+    "error": "TransportError('bulk_read: LIBUSB_ERROR_TIMEOUT (-7)')",
+    "operation": "bulk_read",
+    "code": -7,
+    "detail": "LIBUSB_ERROR_TIMEOUT"
+  },
+  "product_command": "getvar:product",
+  "product_command_sent": true,
+  "product_observation": {
+    "error": "TransportError('bulk_read: LIBUSB_ERROR_TIMEOUT (-7)')",
+    "operation": "bulk_read",
+    "code": -7,
+    "detail": "LIBUSB_ERROR_TIMEOUT"
+  },
+  "flash_wait_elapsed_ms": 15000.538,
+  "case": "positive_lidat",
+  "classification": "NO_OBSERVATION",
+  "artifact": "./generated/product-oracle-v12-positive_lidat.sparse",
+  "artifact_sha256": "e98b80a5c1406e5442b78e3cfadda8d73acc822a1f9125e8884f2c28f23c6028",
+  "runner_sha256": "bb326cc6b219fec4c6e711a78fc9c97d3dc568aa6dd88ea3403ba79e22e02d0d",
+  "transport_sha256": "715eb67fb539abe01a0499ee7f10373becddc8ad48664975f2710b576be4a220",
+  "started_utc": "20261217T214902Z",
+  "finished_utc": "2026-12-17T21:49:22.918305+00:00",
+  "physical_execution_proved": false,
+  "storage_write_observed": false,
+  "storage_write_scope": "not instrumented; possible attempted write explicitly authorized",
+  "run_dir": "./device-runs/20261217T214902Z-product-oracle-v12-positive"
+}

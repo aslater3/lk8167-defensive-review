@@ -1,0 +1,33 @@
+{
+  "case": "negative",
+  "artifact": "./generated/sparse-stage2-product-oracle-v6-negative.bin",
+  "bytes": 356,
+  "sha256": "34d9ab1f4d865aca786a51d873a26d732e7bede3b3575ec87d70dd502f534f55",
+  "exact_operation": [
+    "download exactly 356 bytes to stock fastboot RAM",
+    "issue exactly one flash:unlock against the audited 1 MiB temporary unlock mapping; the stock pre-parser block sink may alter that mapping, but it is not used as an oracle",
+    "after 0 us, issue up to 256 device GET_STATUS transfers, timeout 2 ms, gap 0 us",
+    "read only that flash command's response with a 5 s bound",
+    "classify exact FAILLIDAT/FAILLIDAR from that response; if the same session responded, issue exactly one getvar:product corroboration",
+    "close USB; no reopen, retry, reboot, storage read, restore, or other follow-up"
+  ],
+  "expected_effect": "an accepted IRQ after the aligned forged frame exists selects Stage-2 without the ARMv7 LDM alignment fault; Stage-2 validates and repairs the damaged priority-16 queue, mutates only the positive product byte, points the resumed parser-error response at the matching RAM string, and returns to fastboot",
+  "success_discriminator": "exact same-session FAILLIDAT from the flash response is positive PC proof; a subsequent getvar:product=LIDAT corroborates the retained product mutation. LIDAR, disconnect, reset, timeout, and watchdog recovery do not prove the positive path",
+  "possible_wedge_behavior": "a topology mismatch loops with IRQs disabled; if no useful IRQ occurs, the malformed FILL may reach unmapped RAM; either path can hang LK and end in watchdog reboot",
+  "brom_recovery_consequence": "the temporary primary GPT remains active until separately restored; loss of fastboot may require manual BROM entry, but this runner performs no BROM operation or recovery",
+  "expected_product": "LIDAR",
+  "one_shot": true,
+  "automatic_retry": false,
+  "memory_oracle_only": true,
+  "declared_same_session_product_observation": true,
+  "automatic_unlisted_follow_up": false,
+  "required_ack": "SEND-PRODUCT-ORACLE-V6-DIRECT-MATCHED-NEGATIVE-NO-RETRY",
+  "carrier_report": {
+    "path": "./recovery-runs/forced-tick-v2-read-20261215T123759Z-baseline/report.json",
+    "sha256": "d68c2b66b945c1898ef37120121009cb12f07526fe35aa815411b6bf71167377",
+    "primary_sha256": "290c2e6c9df75d2b3ebcc48c3961c811d18fbd860ce2d425de1410e8c5ccbb16",
+    "protected_kaeru_sha256": "8e8779afc4fed86047de45dcea5559556f68e9e343be5e2e367deb584bae733f",
+    "marker_sha256": "ce21eba856b808f64458d691bf60d2cce7391c25a82afac64ed02aefa5816e54",
+    "meid_sha256": "de9267b55598879e79843afbc788c64d980a61473f0ad22ade5b9aae8b6afd5d"
+  }
+}

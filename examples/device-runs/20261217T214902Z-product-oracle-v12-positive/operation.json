@@ -1,0 +1,40 @@
+{
+  "case": "positive_lidat",
+  "artifact": "./generated/product-oracle-v12-positive_lidat.sparse",
+  "bytes": 340,
+  "sha256": "e98b80a5c1406e5442b78e3cfadda8d73acc822a1f9125e8884f2c28f23c6028",
+  "manifest_sha256": "f4873f37aa71495e605f1ef5f88e44a38b8242285f164383ba06b1bc58a10457",
+  "carrier_report": {
+    "path": "./recovery-runs/forced-tick-v2-read-20261215T134456Z-baseline/report.json",
+    "sha256": "d68c2b66b945c1898ef37120121009cb12f07526fe35aa815411b6bf71167377",
+    "primary_sha256": "290c2e6c9df75d2b3ebcc48c3961c811d18fbd860ce2d425de1410e8c5ccbb16",
+    "protected_kaeru_sha256": "8e8779afc4fed86047de45dcea5559556f68e9e343be5e2e367deb584bae733f",
+    "marker_sha256": "ce21eba856b808f64458d691bf60d2cce7391c25a82afac64ed02aefa5816e54",
+    "meid_sha256": "de9267b55598879e79843afbc788c64d980a61473f0ad22ade5b9aae8b6afd5d"
+  },
+  "exact_operation": [
+    "read product, lk_build_desc, and unlock_status for exact-unit/state identity",
+    "download exactly 340 bytes to stock fastboot RAM",
+    "issue exactly one flash:unlock command",
+    "wait at most 15000 ms for that command's response",
+    "issue exactly one getvar:product attempt even if the flash response is absent",
+    "wait at most 5000 ms for the product response, then close USB"
+  ],
+  "prohibited": [
+    "GET_STATUS burst",
+    "retry",
+    "USB reopen",
+    "reboot",
+    "erase",
+    "storage readback",
+    "BROM operation",
+    "matched-negative send",
+    "any other follow-up command"
+  ],
+  "storage_scope": "Operator acknowledged that flash:unlock may attempt a storage write to the temporary unlock mapping. The audited sparse parser has an eMMC-write loop after its RAM-fill loop. Actual write occurrence, destination, and extent are not established by host tests.",
+  "success_discriminator": "same-session getvar:product response OKAY with payload exactly LIDAT",
+  "non_success": "timeout, disconnect, LIDAR, missing response, or any other result is not execution proof",
+  "physical_execution_proved_before_run": false,
+  "automatic_retry": false,
+  "confirmation": "SEND-V12-POSITIVE-ONCE-STORAGE-WRITE-ACKNOWLEDGED-PRODUCT-AFTER-MISSING-FLASH-RESPONSE"
+}

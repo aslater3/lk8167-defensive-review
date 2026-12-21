@@ -1,0 +1,14 @@
+{
+  "historical_labels_not_live": {
+    "lk_build": "8680deb-20220401_081552",
+    "serial": "<serial>"
+  },
+  "live_sector_bytes": 512,
+  "live_user_bytes": 7818182656,
+  "transport": {
+    "da2_sha256": "3f64ded6c216ce8d79d9d41c5cce18ac54ecb100d44152beff1af75602359630",
+    "emi_sha256": "5132f9585472038b15ecdb5c3158a5823ee8fceb709bd0d098e0eecd9f4f2d8d",
+    "meid_sha256": "de9267b55598879e79843afbc788c64d980a61473f0ad22ade5b9aae8b6afd5d",
+    "preloader_sha256": "5889c056e952d79feb7fee0452670f276e45d7d5fd0ce5b0fac9984dbe6bee89"
+  }
+}

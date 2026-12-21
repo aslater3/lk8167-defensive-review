@@ -1,0 +1,1971 @@
+{
+  "identity": {
+    "usb": {
+      "vid_pid": "0bb4:0c01",
+      "serial": "<serial>",
+      "manufacturer": "MediaTek",
+      "usb_product": "Android",
+      "interface": 0,
+      "alternate": 0,
+      "interface_class": 255,
+      "interface_subclass": 66,
+      "interface_protocol": 3,
+      "ep_in": "0x81",
+      "ep_out": "0x1"
+    },
+    "product": "LIDAR",
+    "lk_build_desc": "8680deb-20220401_081552",
+    "unlock_status": "false"
+  },
+  "download": {
+    "request_status": "DATA",
+    "request_payload": "00000164",
+    "request_info": [],
+    "final_status": "OKAY",
+    "final_payload": "",
+    "final_info": []
+  },
+  "flash_command": "flash:unlock",
+  "flash_command_sent": true,
+  "burst": [
+    {
+      "index": 0,
+      "start_after_flash_us": 0.9,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 212.3
+    },
+    {
+      "index": 1,
+      "start_after_flash_us": 215.9,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 372.0
+    },
+    {
+      "index": 2,
+      "start_after_flash_us": 589.7,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 371.3
+    },
+    {
+      "index": 3,
+      "start_after_flash_us": 962.1,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 373.8
+    },
+    {
+      "index": 4,
+      "start_after_flash_us": 1336.7,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 377.8
+    },
+    {
+      "index": 5,
+      "start_after_flash_us": 1716.1,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 371.4
+    },
+    {
+      "index": 6,
+      "start_after_flash_us": 2088.6,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 373.2
+    },
+    {
+      "index": 7,
+      "start_after_flash_us": 2462.5,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 375.1
+    },
+    {
+      "index": 8,
+      "start_after_flash_us": 2838.9,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.7
+    },
+    {
+      "index": 9,
+      "start_after_flash_us": 3215.7,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 370.3
+    },
+    {
+      "index": 10,
+      "start_after_flash_us": 3586.9,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 373.7
+    },
+    {
+      "index": 11,
+      "start_after_flash_us": 3961.6,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.3
+    },
+    {
+      "index": 12,
+      "start_after_flash_us": 4336.7,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.9
+    },
+    {
+      "index": 13,
+      "start_after_flash_us": 4712.5,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 377.3
+    },
+    {
+      "index": 14,
+      "start_after_flash_us": 5091.6,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 370.5
+    },
+    {
+      "index": 15,
+      "start_after_flash_us": 5463.1,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 376.1
+    },
+    {
+      "index": 16,
+      "start_after_flash_us": 5840.7,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 370.5
+    },
+    {
+      "index": 17,
+      "start_after_flash_us": 6212.3,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.5
+    },
+    {
+      "index": 18,
+      "start_after_flash_us": 6587.6,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 372.9
+    },
+    {
+      "index": 19,
+      "start_after_flash_us": 6961.2,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.2
+    },
+    {
+      "index": 20,
+      "start_after_flash_us": 7336.2,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.5
+    },
+    {
+      "index": 21,
+      "start_after_flash_us": 7711.4,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.0
+    },
+    {
+      "index": 22,
+      "start_after_flash_us": 8086.2,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 375.1
+    },
+    {
+      "index": 23,
+      "start_after_flash_us": 8462.1,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.0
+    },
+    {
+      "index": 24,
+      "start_after_flash_us": 8837.0,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 373.6
+    },
+    {
+      "index": 25,
+      "start_after_flash_us": 9211.3,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 375.8
+    },
+    {
+      "index": 26,
+      "start_after_flash_us": 9588.2,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 372.3
+    },
+    {
+      "index": 27,
+      "start_after_flash_us": 9961.2,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.3
+    },
+    {
+      "index": 28,
+      "start_after_flash_us": 10336.4,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 375.0
+    },
+    {
+      "index": 29,
+      "start_after_flash_us": 10712.3,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 373.2
+    },
+    {
+      "index": 30,
+      "start_after_flash_us": 11086.2,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.4
+    },
+    {
+      "index": 31,
+      "start_after_flash_us": 11461.4,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 375.4
+    },
+    {
+      "index": 32,
+      "start_after_flash_us": 11837.6,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 373.0
+    },
+    {
+      "index": 33,
+      "start_after_flash_us": 12211.5,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 375.3
+    },
+    {
+      "index": 34,
+      "start_after_flash_us": 12588.0,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 373.0
+    },
+    {
+      "index": 35,
+      "start_after_flash_us": 12961.7,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 373.8
+    },
+    {
+      "index": 36,
+      "start_after_flash_us": 13336.3,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 376.1
+    },
+    {
+      "index": 37,
+      "start_after_flash_us": 13713.1,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 372.7
+    },
+    {
+      "index": 38,
+      "start_after_flash_us": 14086.4,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.6
+    },
+    {
+      "index": 39,
+      "start_after_flash_us": 14461.8,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.7
+    },
+    {
+      "index": 40,
+      "start_after_flash_us": 14837.2,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.0
+    },
+    {
+      "index": 41,
+      "start_after_flash_us": 15212.0,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.8
+    },
+    {
+      "index": 42,
+      "start_after_flash_us": 15587.6,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 373.5
+    },
+    {
+      "index": 43,
+      "start_after_flash_us": 15965.7,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 369.9
+    },
+    {
+      "index": 44,
+      "start_after_flash_us": 16336.4,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.8
+    },
+    {
+      "index": 45,
+      "start_after_flash_us": 16712.0,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.1
+    },
+    {
+      "index": 46,
+      "start_after_flash_us": 17086.8,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.0
+    },
+    {
+      "index": 47,
+      "start_after_flash_us": 17461.6,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.6
+    },
+    {
+      "index": 48,
+      "start_after_flash_us": 17836.9,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.2
+    },
+    {
+      "index": 49,
+      "start_after_flash_us": 18211.8,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.6
+    },
+    {
+      "index": 50,
+      "start_after_flash_us": 18587.1,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.5
+    },
+    {
+      "index": 51,
+      "start_after_flash_us": 18962.3,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.8
+    },
+    {
+      "index": 52,
+      "start_after_flash_us": 19338.2,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 372.7
+    },
+    {
+      "index": 53,
+      "start_after_flash_us": 19714.8,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 372.2
+    },
+    {
+      "index": 54,
+      "start_after_flash_us": 20087.7,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 373.0
+    },
+    {
+      "index": 55,
+      "start_after_flash_us": 20461.4,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.4
+    },
+    {
+      "index": 56,
+      "start_after_flash_us": 20836.6,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.7
+    },
+    {
+      "index": 57,
+      "start_after_flash_us": 21212.0,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.1
+    },
+    {
+      "index": 58,
+      "start_after_flash_us": 21586.9,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 377.8
+    },
+    {
+      "index": 59,
+      "start_after_flash_us": 21967.0,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 370.9
+    },
+    {
+      "index": 60,
+      "start_after_flash_us": 22339.5,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.1
+    },
+    {
+      "index": 61,
+      "start_after_flash_us": 22715.0,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 371.4
+    },
+    {
+      "index": 62,
+      "start_after_flash_us": 23087.1,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 373.6
+    },
+    {
+      "index": 63,
+      "start_after_flash_us": 23461.4,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.8
+    },
+    {
+      "index": 64,
+      "start_after_flash_us": 23836.9,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.6
+    },
+    {
+      "index": 65,
+      "start_after_flash_us": 24212.5,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.1
+    },
+    {
+      "index": 66,
+      "start_after_flash_us": 24587.4,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 373.5
+    },
+    {
+      "index": 67,
+      "start_after_flash_us": 24961.5,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.7
+    },
+    {
+      "index": 68,
+      "start_after_flash_us": 25336.9,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.1
+    },
+    {
+      "index": 69,
+      "start_after_flash_us": 25711.7,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 375.2
+    },
+    {
+      "index": 70,
+      "start_after_flash_us": 26087.5,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 373.7
+    },
+    {
+      "index": 71,
+      "start_after_flash_us": 26461.9,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 375.8
+    },
+    {
+      "index": 72,
+      "start_after_flash_us": 26838.4,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 372.4
+    },
+    {
+      "index": 73,
+      "start_after_flash_us": 27211.5,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 375.4
+    },
+    {
+      "index": 74,
+      "start_after_flash_us": 27587.9,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 373.0
+    },
+    {
+      "index": 75,
+      "start_after_flash_us": 27965.0,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 371.5
+    },
+    {
+      "index": 76,
+      "start_after_flash_us": 28337.1,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.4
+    },
+    {
+      "index": 77,
+      "start_after_flash_us": 28713.4,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 372.6
+    },
+    {
+      "index": 78,
+      "start_after_flash_us": 29086.6,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 375.7
+    },
+    {
+      "index": 79,
+      "start_after_flash_us": 29463.3,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 373.3
+    },
+    {
+      "index": 80,
+      "start_after_flash_us": 29837.3,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 373.6
+    },
+    {
+      "index": 81,
+      "start_after_flash_us": 30211.6,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 375.1
+    },
+    {
+      "index": 82,
+      "start_after_flash_us": 30587.4,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 373.7
+    },
+    {
+      "index": 83,
+      "start_after_flash_us": 30961.7,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.1
+    },
+    {
+      "index": 84,
+      "start_after_flash_us": 31336.6,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.8
+    },
+    {
+      "index": 85,
+      "start_after_flash_us": 31712.2,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 373.7
+    },
+    {
+      "index": 86,
+      "start_after_flash_us": 32086.6,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.5
+    },
+    {
+      "index": 87,
+      "start_after_flash_us": 32461.7,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.9
+    },
+    {
+      "index": 88,
+      "start_after_flash_us": 32837.4,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 373.8
+    },
+    {
+      "index": 89,
+      "start_after_flash_us": 33211.9,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 375.4
+    },
+    {
+      "index": 90,
+      "start_after_flash_us": 33588.1,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 373.0
+    },
+    {
+      "index": 91,
+      "start_after_flash_us": 33961.8,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.2
+    },
+    {
+      "index": 92,
+      "start_after_flash_us": 34336.7,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.9
+    },
+    {
+      "index": 93,
+      "start_after_flash_us": 34712.7,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 373.5
+    },
+    {
+      "index": 94,
+      "start_after_flash_us": 35087.0,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 373.9
+    },
+    {
+      "index": 95,
+      "start_after_flash_us": 35461.5,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.8
+    },
+    {
+      "index": 96,
+      "start_after_flash_us": 35837.0,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 375.0
+    },
+    {
+      "index": 97,
+      "start_after_flash_us": 36213.0,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 373.6
+    },
+    {
+      "index": 98,
+      "start_after_flash_us": 36587.4,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.3
+    },
+    {
+      "index": 99,
+      "start_after_flash_us": 36962.4,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.2
+    },
+    {
+      "index": 100,
+      "start_after_flash_us": 37337.2,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.7
+    },
+    {
+      "index": 101,
+      "start_after_flash_us": 37712.7,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.3
+    },
+    {
+      "index": 102,
+      "start_after_flash_us": 38087.7,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 378.1
+    },
+    {
+      "index": 103,
+      "start_after_flash_us": 38468.0,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 372.1
+    },
+    {
+      "index": 104,
+      "start_after_flash_us": 38842.6,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 370.7
+    },
+    {
+      "index": 105,
+      "start_after_flash_us": 39214.8,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 372.0
+    },
+    {
+      "index": 106,
+      "start_after_flash_us": 39587.6,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 373.9
+    },
+    {
+      "index": 107,
+      "start_after_flash_us": 39965.8,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 371.1
+    },
+    {
+      "index": 108,
+      "start_after_flash_us": 40337.6,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.5
+    },
+    {
+      "index": 109,
+      "start_after_flash_us": 40713.3,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 373.6
+    },
+    {
+      "index": 110,
+      "start_after_flash_us": 41087.6,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 373.5
+    },
+    {
+      "index": 111,
+      "start_after_flash_us": 41461.8,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 375.4
+    },
+    {
+      "index": 112,
+      "start_after_flash_us": 41838.3,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 373.3
+    },
+    {
+      "index": 113,
+      "start_after_flash_us": 42212.3,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 375.2
+    },
+    {
+      "index": 114,
+      "start_after_flash_us": 42588.2,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 372.6
+    },
+    {
+      "index": 115,
+      "start_after_flash_us": 42961.5,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 375.1
+    },
+    {
+      "index": 116,
+      "start_after_flash_us": 43337.3,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.7
+    },
+    {
+      "index": 117,
+      "start_after_flash_us": 43715.5,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 371.3
+    },
+    {
+      "index": 118,
+      "start_after_flash_us": 44087.5,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 373.8
+    },
+    {
+      "index": 119,
+      "start_after_flash_us": 44462.0,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.8
+    },
+    {
+      "index": 120,
+      "start_after_flash_us": 44837.6,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.1
+    },
+    {
+      "index": 121,
+      "start_after_flash_us": 45212.5,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.4
+    },
+    {
+      "index": 122,
+      "start_after_flash_us": 45587.7,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.3
+    },
+    {
+      "index": 123,
+      "start_after_flash_us": 45963.0,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 373.7
+    },
+    {
+      "index": 124,
+      "start_after_flash_us": 46337.4,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.8
+    },
+    {
+      "index": 125,
+      "start_after_flash_us": 46712.9,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 373.3
+    },
+    {
+      "index": 126,
+      "start_after_flash_us": 47086.9,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.7
+    },
+    {
+      "index": 127,
+      "start_after_flash_us": 47462.3,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.3
+    },
+    {
+      "index": 128,
+      "start_after_flash_us": 47837.5,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 373.9
+    },
+    {
+      "index": 129,
+      "start_after_flash_us": 48212.5,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.7
+    },
+    {
+      "index": 130,
+      "start_after_flash_us": 48587.9,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 373.4
+    },
+    {
+      "index": 131,
+      "start_after_flash_us": 48962.1,
+      "result": "completed",
+      "response_hex": "0100",
+      "duration_us": 374.4
+    },
+    {
+      "index": 132,
+      "start_after_flash_us": 49337.1,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2075.4
+    },
+    {
+      "index": 133,
+      "start_after_flash_us": 51416.3,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2067.8
+    },
+    {
+      "index": 134,
+      "start_after_flash_us": 53492.6,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2070.9
+    },
+    {
+      "index": 135,
+      "start_after_flash_us": 55567.0,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2070.9
+    },
+    {
+      "index": 136,
+      "start_after_flash_us": 57641.3,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2065.1
+    },
+    {
+      "index": 137,
+      "start_after_flash_us": 59708.2,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2063.2
+    },
+    {
+      "index": 138,
+      "start_after_flash_us": 61772.6,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2064.5
+    },
+    {
+      "index": 139,
+      "start_after_flash_us": 63838.9,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2064.5
+    },
+    {
+      "index": 140,
+      "start_after_flash_us": 65904.8,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2064.0
+    },
+    {
+      "index": 141,
+      "start_after_flash_us": 67970.3,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2064.5
+    },
+    {
+      "index": 142,
+      "start_after_flash_us": 70036.8,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2072.4
+    },
+    {
+      "index": 143,
+      "start_after_flash_us": 72112.9,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2068.8
+    },
+    {
+      "index": 144,
+      "start_after_flash_us": 74184.4,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2074.0
+    },
+    {
+      "index": 145,
+      "start_after_flash_us": 76262.7,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2070.5
+    },
+    {
+      "index": 146,
+      "start_after_flash_us": 78340.9,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2064.7
+    },
+    {
+      "index": 147,
+      "start_after_flash_us": 80407.3,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2066.1
+    },
+    {
+      "index": 148,
+      "start_after_flash_us": 82476.0,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2074.3
+    },
+    {
+      "index": 149,
+      "start_after_flash_us": 84553.4,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2067.3
+    },
+    {
+      "index": 150,
+      "start_after_flash_us": 86622.5,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2077.7
+    },
+    {
+      "index": 151,
+      "start_after_flash_us": 88704.5,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 4135.8
+    },
+    {
+      "index": 152,
+      "start_after_flash_us": 92845.3,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2068.9
+    },
+    {
+      "index": 153,
+      "start_after_flash_us": 94915.9,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2067.1
+    },
+    {
+      "index": 154,
+      "start_after_flash_us": 96985.0,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2068.4
+    },
+    {
+      "index": 155,
+      "start_after_flash_us": 99055.8,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2068.3
+    },
+    {
+      "index": 156,
+      "start_after_flash_us": 101125.7,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2068.0
+    },
+    {
+      "index": 157,
+      "start_after_flash_us": 103195.9,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2077.5
+    },
+    {
+      "index": 158,
+      "start_after_flash_us": 105277.9,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2069.6
+    },
+    {
+      "index": 159,
+      "start_after_flash_us": 107349.8,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2068.8
+    },
+    {
+      "index": 160,
+      "start_after_flash_us": 109421.3,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2072.4
+    },
+    {
+      "index": 161,
+      "start_after_flash_us": 111496.5,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2063.7
+    },
+    {
+      "index": 162,
+      "start_after_flash_us": 113561.5,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2072.8
+    },
+    {
+      "index": 163,
+      "start_after_flash_us": 115638.3,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2066.1
+    },
+    {
+      "index": 164,
+      "start_after_flash_us": 117705.8,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2067.9
+    },
+    {
+      "index": 165,
+      "start_after_flash_us": 119776.4,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2072.7
+    },
+    {
+      "index": 166,
+      "start_after_flash_us": 121852.3,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2064.5
+    },
+    {
+      "index": 167,
+      "start_after_flash_us": 123918.2,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2066.9
+    },
+    {
+      "index": 168,
+      "start_after_flash_us": 125987.9,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2063.9
+    },
+    {
+      "index": 169,
+      "start_after_flash_us": 128053.2,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2065.9
+    },
+    {
+      "index": 170,
+      "start_after_flash_us": 130121.6,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2069.7
+    },
+    {
+      "index": 171,
+      "start_after_flash_us": 132193.9,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2067.4
+    },
+    {
+      "index": 172,
+      "start_after_flash_us": 134262.8,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2083.4
+    },
+    {
+      "index": 173,
+      "start_after_flash_us": 136369.4,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2075.9
+    },
+    {
+      "index": 174,
+      "start_after_flash_us": 138448.0,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2067.6
+    },
+    {
+      "index": 175,
+      "start_after_flash_us": 140517.7,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2068.2
+    },
+    {
+      "index": 176,
+      "start_after_flash_us": 142588.6,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2063.7
+    },
+    {
+      "index": 177,
+      "start_after_flash_us": 144653.7,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2066.1
+    },
+    {
+      "index": 178,
+      "start_after_flash_us": 146722.4,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2072.6
+    },
+    {
+      "index": 179,
+      "start_after_flash_us": 148798.5,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2072.5
+    },
+    {
+      "index": 180,
+      "start_after_flash_us": 150872.9,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2067.4
+    },
+    {
+      "index": 181,
+      "start_after_flash_us": 152943.1,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2068.9
+    },
+    {
+      "index": 182,
+      "start_after_flash_us": 155014.3,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2068.0
+    },
+    {
+      "index": 183,
+      "start_after_flash_us": 157085.4,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2068.5
+    },
+    {
+      "index": 184,
+      "start_after_flash_us": 159156.6,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2063.4
+    },
+    {
+      "index": 185,
+      "start_after_flash_us": 161221.4,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2068.6
+    },
+    {
+      "index": 186,
+      "start_after_flash_us": 163293.0,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2065.5
+    },
+    {
+      "index": 187,
+      "start_after_flash_us": 165359.8,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2082.6
+    },
+    {
+      "index": 188,
+      "start_after_flash_us": 167447.2,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2071.3
+    },
+    {
+      "index": 189,
+      "start_after_flash_us": 169520.8,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2064.1
+    },
+    {
+      "index": 190,
+      "start_after_flash_us": 171586.8,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2067.8
+    },
+    {
+      "index": 191,
+      "start_after_flash_us": 173658.0,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2065.3
+    },
+    {
+      "index": 192,
+      "start_after_flash_us": 175729.8,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2065.2
+    },
+    {
+      "index": 193,
+      "start_after_flash_us": 177796.4,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2064.5
+    },
+    {
+      "index": 194,
+      "start_after_flash_us": 179862.8,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2064.0
+    },
+    {
+      "index": 195,
+      "start_after_flash_us": 181928.6,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2063.9
+    },
+    {
+      "index": 196,
+      "start_after_flash_us": 183994.1,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2067.9
+    },
+    {
+      "index": 197,
+      "start_after_flash_us": 186064.9,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2066.0
+    },
+    {
+      "index": 198,
+      "start_after_flash_us": 188133.0,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2074.1
+    },
+    {
+      "index": 199,
+      "start_after_flash_us": 190211.1,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2066.0
+    },
+    {
+      "index": 200,
+      "start_after_flash_us": 192278.8,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2062.6
+    },
+    {
+      "index": 201,
+      "start_after_flash_us": 194345.6,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2065.5
+    },
+    {
+      "index": 202,
+      "start_after_flash_us": 196413.6,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2063.3
+    },
+    {
+      "index": 203,
+      "start_after_flash_us": 198478.2,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2073.1
+    },
+    {
+      "index": 204,
+      "start_after_flash_us": 200553.8,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2068.5
+    },
+    {
+      "index": 205,
+      "start_after_flash_us": 202624.8,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2065.2
+    },
+    {
+      "index": 206,
+      "start_after_flash_us": 204691.9,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2070.1
+    },
+    {
+      "index": 207,
+      "start_after_flash_us": 206765.6,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2063.8
+    },
+    {
+      "index": 208,
+      "start_after_flash_us": 208831.0,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2073.8
+    },
+    {
+      "index": 209,
+      "start_after_flash_us": 210909.4,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2075.7
+    },
+    {
+      "index": 210,
+      "start_after_flash_us": 212988.1,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2065.1
+    },
+    {
+      "index": 211,
+      "start_after_flash_us": 215054.8,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2068.6
+    },
+    {
+      "index": 212,
+      "start_after_flash_us": 217132.3,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2071.3
+    },
+    {
+      "index": 213,
+      "start_after_flash_us": 219205.9,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2069.0
+    },
+    {
+      "index": 214,
+      "start_after_flash_us": 221277.7,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2070.7
+    },
+    {
+      "index": 215,
+      "start_after_flash_us": 223351.3,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2065.8
+    },
+    {
+      "index": 216,
+      "start_after_flash_us": 225418.5,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2074.6
+    },
+    {
+      "index": 217,
+      "start_after_flash_us": 227508.8,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2075.5
+    },
+    {
+      "index": 218,
+      "start_after_flash_us": 229587.6,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2064.5
+    },
+    {
+      "index": 219,
+      "start_after_flash_us": 231653.7,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2063.0
+    },
+    {
+      "index": 220,
+      "start_after_flash_us": 233718.3,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2064.1
+    },
+    {
+      "index": 221,
+      "start_after_flash_us": 235783.9,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2063.5
+    },
+    {
+      "index": 222,
+      "start_after_flash_us": 237849.5,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2065.7
+    },
+    {
+      "index": 223,
+      "start_after_flash_us": 239917.0,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2062.8
+    },
+    {
+      "index": 224,
+      "start_after_flash_us": 241981.1,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2062.0
+    },
+    {
+      "index": 225,
+      "start_after_flash_us": 244044.4,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2066.0
+    },
+    {
+      "index": 226,
+      "start_after_flash_us": 246112.7,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2064.1
+    },
+    {
+      "index": 227,
+      "start_after_flash_us": 248178.1,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2074.0
+    },
+    {
+      "index": 228,
+      "start_after_flash_us": 250254.4,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2070.5
+    },
+    {
+      "index": 229,
+      "start_after_flash_us": 252327.9,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2064.2
+    },
+    {
+      "index": 230,
+      "start_after_flash_us": 254393.4,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2062.7
+    },
+    {
+      "index": 231,
+      "start_after_flash_us": 256460.7,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2063.3
+    },
+    {
+      "index": 232,
+      "start_after_flash_us": 258525.4,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2062.7
+    },
+    {
+      "index": 233,
+      "start_after_flash_us": 260591.5,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2065.9
+    },
+    {
+      "index": 234,
+      "start_after_flash_us": 262660.3,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2063.1
+    },
+    {
+      "index": 235,
+      "start_after_flash_us": 264724.9,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2062.3
+    },
+    {
+      "index": 236,
+      "start_after_flash_us": 266788.7,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2064.1
+    },
+    {
+      "index": 237,
+      "start_after_flash_us": 268854.9,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2067.7
+    },
+    {
+      "index": 238,
+      "start_after_flash_us": 270924.2,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2065.2
+    },
+    {
+      "index": 239,
+      "start_after_flash_us": 272991.4,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2063.2
+    },
+    {
+      "index": 240,
+      "start_after_flash_us": 275055.8,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2062.1
+    },
+    {
+      "index": 241,
+      "start_after_flash_us": 277119.3,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2065.3
+    },
+    {
+      "index": 242,
+      "start_after_flash_us": 279186.6,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2062.2
+    },
+    {
+      "index": 243,
+      "start_after_flash_us": 281250.0,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2065.6
+    },
+    {
+      "index": 244,
+      "start_after_flash_us": 283317.0,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2063.9
+    },
+    {
+      "index": 245,
+      "start_after_flash_us": 285382.3,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2065.7
+    },
+    {
+      "index": 246,
+      "start_after_flash_us": 287449.5,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2066.4
+    },
+    {
+      "index": 247,
+      "start_after_flash_us": 289518.2,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2063.8
+    },
+    {
+      "index": 248,
+      "start_after_flash_us": 291583.3,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2062.1
+    },
+    {
+      "index": 249,
+      "start_after_flash_us": 293646.7,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2068.1
+    },
+    {
+      "index": 250,
+      "start_after_flash_us": 295717.2,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2065.4
+    },
+    {
+      "index": 251,
+      "start_after_flash_us": 297787.9,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2064.3
+    },
+    {
+      "index": 252,
+      "start_after_flash_us": 299853.8,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2063.5
+    },
+    {
+      "index": 253,
+      "start_after_flash_us": 301918.7,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2064.7
+    },
+    {
+      "index": 254,
+      "start_after_flash_us": 303984.9,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2068.7
+    },
+    {
+      "index": 255,
+      "start_after_flash_us": 306056.1,
+      "result": "transport_error",
+      "code": -7,
+      "detail": "LIBUSB_ERROR_TIMEOUT",
+      "duration_us": 2064.0
+    }
+  ],
+  "flash_response": {
+    "error": "TransportError('bulk_read: LIBUSB_ERROR_TIMEOUT (-7)')"
+  },
+  "product_observation": null,
+  "case": "negative",
+  "classification": "NO_OBSERVATION",
+  "artifact": "./generated/sparse-stage2-product-oracle-v6-negative.bin",
+  "bytes": 356,
+  "sha256": "34d9ab1f4d865aca786a51d873a26d732e7bede3b3575ec87d70dd502f534f55",
+  "started_unix": 1797339771.5246172,
+  "duration_s": 5.365847,
+  "carrier_report": {
+    "path": "./recovery-runs/forced-tick-v2-read-20261215T123759Z-baseline/report.json",
+    "sha256": "d68c2b66b945c1898ef37120121009cb12f07526fe35aa815411b6bf71167377",
+    "primary_sha256": "290c2e6c9df75d2b3ebcc48c3961c811d18fbd860ce2d425de1410e8c5ccbb16",
+    "protected_kaeru_sha256": "8e8779afc4fed86047de45dcea5559556f68e9e343be5e2e367deb584bae733f",
+    "marker_sha256": "ce21eba856b808f64458d691bf60d2cce7391c25a82afac64ed02aefa5816e54",
+    "meid_sha256": "de9267b55598879e79843afbc788c64d980a61473f0ad22ade5b9aae8b6afd5d"
+  },
+  "automatic_retry": false,
+  "memory_oracle_only": true,
+  "declared_same_session_product_observation": true,
+  "automatic_unlisted_follow_up": false
+}
