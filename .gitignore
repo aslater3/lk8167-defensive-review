@@ -23,3 +23,4 @@ __pycache__/
 # verifier output (build artifact)
 generated/
 !generated/.gitkeep
+patch/test_alloc_fill_chunk
