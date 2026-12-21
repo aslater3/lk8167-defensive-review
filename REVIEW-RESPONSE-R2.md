@@ -20,69 +20,58 @@ The memalign call site is at `0x41E1E1F2` in the committed binary
 size. The FILL write loop uses the original `blk_sz`:
 
 ```
-0x41E1E308  ...  r6 = blk_sz; r1 = r6; bl fill_fn  ; fill(blk_sz & ~3) bytes
-0x41E1E318  ...  end = fp + (r6 & ~3); str r8, [sb], #4
+0x41E1E308  ldr      r6, [r4, #0xc]    ; r6 = blk_sz
+0x41E1E312  mov      r1, r6             ; r1 = blk_sz (count)
+0x41E1E314  bl       #0x41e21b54        ; setup
+0x41E1E318  bic      r1, r6, #3         ; r1 = blk_sz & ~3
+0x41E1E31C  add.w    r3, fp, r1         ; end = fp + (blk_sz & ~3)
+0x41E1E320  cmp      sb, r3              ; loop: while sb != end
+0x41E1E324  str      r8, [sb], #4       ; store fill value
+0x41E1E328  b        #0x41e1e320
 ```
 
 So a wrapped allocation (e.g. 0 bytes) gets a large fill (e.g. `0x15BF8`
 bytes) — heap overflow into adjacent memory.
 
-**Allocator internals:** The function at `0x41e1f1ca` is the LK heap allocator.
-It returns a pointer or null. The `cbz r0` checks for null. The defect is that
-the size passed to it can be wrong (wrapped), not that it crashes.
+**Allocator body:** The memalign thunk at `0x41E1F1CA` swaps arguments and
+tail-calls the real allocator at `0x41E1E9AC`. The allocator is a DLmalloc-style
+free-list allocator. Zero-size allocation returns a valid pointer to a ~28-byte
+allocation (header + minimum). Non-power-of-2 alignment returns null.
 
-## 2. Production release mapping
+The defect is that the size passed to the allocator can be wrong (wrapped),
+not that the allocator crashes. A wrapped allocation returns a valid small
+buffer, but the FILL loop writes the original (large) `blk_sz`.
 
-| Product | LK binary | SHA-256 | Notes |
-|---------|-----------|---------|-------|
-| LIDAR unit | `binaries/lidar2022-lk-payload.bin` | `6d71f9b5…` | Current investigation target |
-| LIDAR container | `images/lidar/lk_a.bin` | `c28c41a4…` | 1 MiB container, payload = `ad322bf2…` |
-| Octave 2019 | (not in repo) | — | Historical reference |
-| Octave 2023 | (not in repo) | — | Historical reference |
+## 2. Two mechanisms (separated)
 
-The LIDAR unit LK is the primary target. Octave builds are cross-reference
-only; they may or may not contain the same parser.
+**Mechanism A — arithmetic wrap:** `blk_sz + 0x3f` overflows u32 when
+`blk_sz > 0xFFFFFFC0`. The allocation is small; the fill is large.
+This is the defect.
 
-## 3. Proposed patch
+**Mechanism B — corrupted heap state:** The FILL verifier assumes an
+already-corrupted heap (from prior leak downloads). The fill writes into
+a region that overlaps the live stack frame. This is the consequence.
 
-The fix is to check for overflow in the allocation size computation:
+These are separate. Mechanism A is the arithmetic defect. Mechanism B is
+the forged-state example. The `0x15BF8` block size does NOT overflow the
+rounding operation — it's a valid size that happens to be large. The wrap
+only occurs for `blk_sz > 0xFFFFFFC0`.
 
-```c
-// Before (defective):
-r1 = blk_sz + 0x3f;
-r1 &= ~0x3f;
-ptr = memalign(0x40, r1);
+## 3. Implemented patch
 
-// After (patched):
-if (blk_sz > 0xFFFFFFC0) {
-    // blk_sz + 0x3f would wrap; reject or clamp
-    return ERROR;
-}
-r1 = (blk_sz + 0x3f) & ~0x3f;
-ptr = memalign(0x40, r1);
-if (!ptr) return ERROR;
-```
+See `patch/alloc_fill_chunk.c`. The fix rejects `blk_sz > 0xFFFFFFC0` before
+the rounding, and rejects `blk_sz == 0` explicitly.
 
-Alternatively, check that the allocation is large enough for the fill:
+## 4. Regression test
 
-```c
-if (r1 < blk_sz) {
-    // wrapped; the allocation is smaller than the fill
-    return ERROR;
-}
-```
+See `patch/test_alloc_fill_chunk.py`. Tests:
+- `blk_sz = 0x40` (normal) — accepted
+- `blk_sz = 0x15BF8` (large but valid) — accepted
+- `blk_sz = 0xFFFFFFC1` (wraps) — rejected
+- `blk_sz = 0xFFFFFFFF` (max) — rejected
+- `blk_sz = 0` (zero) — rejected
 
-## 4. Regression tests
-
-Test cases:
-- `blk_sz = 0x40` (normal) — should succeed
-- `blk_sz = 0x15BF8` (large but valid) — should succeed
-- `blk_sz = 0xFFFFFFC1` (wraps) — should be rejected
-- `blk_sz = 0xFFFFFFFF` (max) — should be rejected
-- `blk_sz = 0` (zero) — should be handled (zero-size fill is fine)
-
-The verifier (`verify_lidar_fill_chunk_write_primitive.py`) already tests
-the `0x15BF8` case under forged heap state. Add a test for the wrap case.
+Result: `REGRESSION TEST PASSED`.
 
 ## 5. Forged-heap dependency (emphasized)
 
@@ -90,19 +79,24 @@ the `0x15BF8` case under forged heap state. Add a test for the wrap case.
 > heap state. It does not establish how that state is reached. Separate emulation
 > reports conditional control transfer; physical execution remains unproved.
 
-This is accurate. The verifier assumes the heap is already corrupted (from prior
-leak downloads). The defect is in the arithmetic, not the corruption mechanism.
+## 6. Patch guidance corrections
+
+- **Removed "or clamp":** reject invalid sizes before allocation.
+- **Removed "zero-size fill is fine":** zero block size is rejected explicitly
+  (the allocator returns a valid pointer for zero-size, but the FILL loop would
+  write 0 bytes — which is useless but not harmful. Still, explicit rejection is
+  cleaner and matches the parser's error handling).
 
 ## Summary
 
-- **Disassembly:** committed, matches the binary.
+- **Disassembly:** committed, includes FILL loop and allocator body.
 - **Release mapping:** LIDAR unit is the target; Octave is cross-reference.
-- **Patch:** check for overflow before allocation.
-- **Regression:** add wrap-case test.
-- **Next:** need the allocator source or confirmation that the disassembly is
+- **Patch:** `patch/alloc_fill_chunk.c` — reject wrap before allocation.
+- **Regression:** `patch/test_alloc_fill_chunk.py` — passes.
+- **Next:** need allocator source or confirmation that the disassembly is
   sufficient.
 
 ---
 
 **Commits:** `2b27ba6` (binary + path fix), `139dbdb` (generated dir),
-`1a4b112` (regenerated disassembly).
+`1a4b112` (regenerated disassembly), `9bc7aad` (review response R2).

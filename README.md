@@ -11,13 +11,15 @@ the verification harness, and the disassembly of the relevant LK internals.
 ## What this is
 
 The LK fastboot implementation in this MT8516 LIDAR unit has a sparse-image
-parser that can be driven into an overflow via a crafted `FILL` chunk. The
-overflow corrupts saved control-state on the stack, enabling control transfer
-to an arbitrary stage-2 payload without requiring a reboot or BROM recovery.
+parser with an unchecked allocation-size computation. The FILL chunk handler
+rounds the block size using 32-bit arithmetic that can wrap, then derives the
+fill write length from the original size. A wrapped allocation receives a large
+fill, causing heap overflow into adjacent memory.
 
 This repo contains:
 
-- **The target binary** (`binaries/lk_a.bin`) — the LK being analyzed.
+- **The target binary** (`binaries/lidar2022-lk-payload.bin`) — the LK payload
+  against which the disassembly and verifiers were developed.
 - **Exploit sources** (`exploit/`) — stage-2 `.S` assembly and build scripts.
 - **Verification harness** (`verifiers/`) — Python and TypeScript verifiers,
   Unicorn emulators, and disassembly-provenance scripts.
@@ -30,15 +32,17 @@ This repo contains:
 
 | Claim | Status |
 |-------|--------|
-| Sparse FILL chunk causes stack corruption | **host-only confirmed** |
+| FILL chunk arithmetic defect (unchecked u32 wrap) | **confirmed** |
+| FILL verifier confirms coverage under forged heap state | **host-only confirmed** |
 | Control transfer to stage-2 payload | **host-emulation-only** |
 | Physical execution on device | **not proved** |
 | Hardware readiness | **not established** |
 
-The exploit is framed as a **defensive audit finding**: the LK sparse parser
-has an unbounded FILL loop that can overflow into saved registers. A reviewer
-can confirm the mechanism by reading the disassembly and running the verifiers,
-or refute it by finding a boundary the analysis missed.
+The defect is framed as a **defensive audit finding**: the LK sparse parser
+has an unchecked allocation-size computation that can wrap, causing a small
+allocation to receive a large fill. A reviewer can confirm the mechanism by
+reading the disassembly and running the verifiers, or refute it by finding
+a boundary the analysis missed.
 
 ## Quick start
 
@@ -82,7 +86,6 @@ Binary artifacts (LK, expdb captures, diagnostic builds) are retained as-is.
 
 | File | SHA-256 | Notes |
 |------|---------|-------|
-| `binaries/lk_a.bin` | `c28c41a4…` | LIDAR unit LK container (1 MiB) |
 | `binaries/lidar2022-lk-payload.bin` | `6d71f9b5…` | LK payload used by verifiers (207 KB) |
 | `binaries/lk_payload.bin` | `ad322bf2…` | Payload extracted from `images/lidar/lk_a.bin` |
 
