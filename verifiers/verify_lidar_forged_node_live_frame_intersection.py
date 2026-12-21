@@ -8,7 +8,7 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-LK = Path("../rea-analysis/lidar2022-lk-payload.bin")
+LK = Path('binaries/lidar2022-lk-payload.bin')
 OUT = ROOT / "generated" / "lidar-forged-node-live-frame-intersection.json"
 LK_SHA256 = "6d71f9b522bf2954f3a57137c9f5e0a8fad081dd3e618ee36b280d820cb13e01"
 BASE = 0x41E00000

@@ -11,7 +11,7 @@ from pathlib import Path
 from capstone import CS_ARCH_ARM, CS_MODE_LITTLE_ENDIAN, CS_MODE_THUMB, Cs
 
 ROOT = Path(__file__).resolve().parent
-LK = Path("../rea-analysis/lidar2022-lk-payload.bin")
+LK = Path('binaries/lidar2022-lk-payload.bin')
 PLACEMENT = ROOT / "generated/lidar-bootstrap-hole-sparse-placement.json"
 OUT = ROOT / "generated/lidar-singlebootloader-cross-invocation.json"
 BASE = 0x41E00000

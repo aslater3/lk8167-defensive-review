@@ -5,7 +5,7 @@ from unicorn import Uc, UC_ARCH_ARM, UC_MODE_THUMB, UC_HOOK_CODE, UC_HOOK_MEM_IN
 from unicorn.arm_const import UC_ARM_REG_R0, UC_ARM_REG_R1, UC_ARM_REG_R3, UC_ARM_REG_R4, UC_ARM_REG_SP, UC_ARM_REG_LR, UC_ARM_REG_PC, UC_ARM_REG_CPSR
 from capstone import Cs, CS_ARCH_ARM, CS_MODE_THUMB
 
-LK = '../rea-analysis/lidar2022-lk-payload.bin'
+LK = 'binaries/lidar2022-lk-payload.bin'
 LK_SHA = '6d71f9b522bf2954f3a57137c9f5e0a8fad081dd3e618ee36b280d820cb13e01'
 REPORT = './generated/lidar-precb-direct-path-emulation-v24.json'
 DUMP = '<cache>/scratch/v24-precb-direct-path-disas.txt'

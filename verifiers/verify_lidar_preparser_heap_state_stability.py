@@ -12,7 +12,7 @@ import json
 from pathlib import Path
 
 BASE = 0x41E00000
-LK = Path("../rea-analysis/lidar2022-lk-payload.bin")
+LK = Path('binaries/lidar2022-lk-payload.bin')
 LK_SHA256 = "6d71f9b522bf2954f3a57137c9f5e0a8fad081dd3e618ee36b280d820cb13e01"
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "generated" / "lidar-preparser-heap-state-stability.json"

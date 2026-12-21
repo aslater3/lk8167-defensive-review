@@ -14,7 +14,7 @@ from pathlib import Path
 
 BASE = 0x41E00000
 MASK = 0xFFFFFFFF
-LK = Path("../rea-analysis/lidar2022-lk-payload.bin")
+LK = Path('binaries/lidar2022-lk-payload.bin')
 GPT = Path(__file__).with_name("generated") / "stage1-expdb-as-unlock-gpt-34sectors.bin"
 OUT = Path(__file__).with_name("generated") / "lidar-sparse-raw-write-retarget.json"
 LK_SHA256 = "6d71f9b522bf2954f3a57137c9f5e0a8fad081dd3e618ee36b280d820cb13e01"

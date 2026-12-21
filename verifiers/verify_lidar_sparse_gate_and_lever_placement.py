@@ -9,7 +9,7 @@ import struct
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-LK = Path("../rea-analysis/lidar2022-lk-payload.bin")
+LK = Path('binaries/lidar2022-lk-payload.bin')
 GPT = ROOT / "generated/stage1-expdb-as-unlock-gpt-34sectors.bin"
 PLACEMENT = ROOT / "generated/lidar-bootstrap-hole-sparse-placement.json"
 REPORT = ROOT / "generated/lidar-sparse-gate-and-lever-placement.json"

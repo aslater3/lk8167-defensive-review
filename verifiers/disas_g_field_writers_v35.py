@@ -26,7 +26,7 @@ control_transfer_proved=host-emulation-only.
 """
 import json, hashlib, struct, re, os
 
-LK = '../rea-analysis/lidar2022-lk-payload.bin'
+LK = 'binaries/lidar2022-lk-payload.bin'
 BASE = 0x41E00000
 SCRATCH = '<cache>/scratch'
 OUT_DIS = os.path.join(SCRATCH, 'v35-g-field-writers-disas.txt')

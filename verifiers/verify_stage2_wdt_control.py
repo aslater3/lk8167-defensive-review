@@ -16,7 +16,7 @@ from unicorn.arm_const import (
 from unicorn.unicorn import Uc, UcError
 from unicorn.unicorn_const import UC_HOOK_MEM_WRITE
 
-LK = Path('../rea-analysis/lidar2022-lk-payload.bin')
+LK = Path('binaries/lidar2022-lk-payload.bin')
 LK_SHA256 = '6d71f9b522bf2954f3a57137c9f5e0a8fad081dd3e618ee36b280d820cb13e01'
 BASE = 0x41E00000
 ENTRY = 0x41E11CFD

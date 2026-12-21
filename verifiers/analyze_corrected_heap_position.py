@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "generated" / "next-iteration" / "corrected-heap-analysis.json"
 OUT.parent.mkdir(parents=True, exist_ok=True)
 
-LK = Path("../rea-analysis/lidar2022-lk-payload.bin")
+LK = Path('binaries/lidar2022-lk-payload.bin')
 LK_SHA = "6d71f9b522bf2954f3a57137c9f5e0a8fad081dd3e618ee36b280d820cb13e01"
 
 # Constants from prior verifiers

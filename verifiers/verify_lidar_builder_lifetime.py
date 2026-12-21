@@ -26,7 +26,7 @@ import hashlib
 import json
 import sys
 
-BIN = "../rea-analysis/lidar2022-lk-payload.bin"
+BIN = 'binaries/lidar2022-lk-payload.bin'
 EXPECTED_SHA = "6d71f9b522bf2954f3a57137c9f5e0a8fad081dd3e618ee36b280d820cb13e01"
 BASE = 0x41E00000
 

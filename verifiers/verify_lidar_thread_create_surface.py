@@ -16,7 +16,7 @@ from pathlib import Path
 from capstone import CS_ARCH_ARM, CS_MODE_LITTLE_ENDIAN, CS_MODE_THUMB, Cs
 from capstone.arm import ARM_OP_IMM
 
-LK = Path("../rea-analysis/lidar2022-lk-payload.bin")
+LK = Path('binaries/lidar2022-lk-payload.bin')
 BASE = 0x41E00000
 EXPECTED_LK_SHA256 = "6d71f9b522bf2954f3a57137c9f5e0a8fad081dd3e618ee36b280d820cb13e01"
 OUT = Path(__file__).with_name("generated") / "lidar-thread-create-surface.json"

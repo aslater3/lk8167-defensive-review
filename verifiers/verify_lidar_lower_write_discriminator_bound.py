@@ -9,7 +9,7 @@ from pathlib import Path
 
 BASE = 0x41E00000
 ROOT = Path(__file__).resolve().parent
-LK = Path("../rea-analysis/lidar2022-lk-payload.bin")
+LK = Path('binaries/lidar2022-lk-payload.bin')
 LOWER_REPORT = ROOT / "generated/lidar-sparse-dataflow-and-lower-write.json"
 ONE_MIB_RESULT = ROOT / "device-runs/20261216T004247Z-persistent-stage2-shrunkfill/result.json"
 TWO_MIB_RESULT = ROOT / "device-runs/20261216T021747Z-persistent-stage2-2miblever/result.json"

@@ -3,7 +3,7 @@ import hashlib, json
 from pathlib import Path
 from capstone import Cs, CS_ARCH_ARM, CS_MODE_THUMB
 
-LK = '../rea-analysis/lidar2022-lk-payload.bin'
+LK = 'binaries/lidar2022-lk-payload.bin'
 LK_SHA = '6d71f9b522bf2954f3a57137c9f5e0a8fad081dd3e618ee36b280d820cb13e01'
 blob = Path(LK).read_bytes()
 assert hashlib.sha256(blob).hexdigest() == LK_SHA, 'LK hash mismatch'

@@ -13,7 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 GENERATED = ROOT / 'generated'
 OUT = GENERATED / 'lidar-x1-x3-fidelity-matrix.json'
-LK = Path('../rea-analysis/lidar2022-lk-payload.bin')
+LK = Path('binaries/lidar2022-lk-payload.bin')
 LK_SHA256 = '6d71f9b522bf2954f3a57137c9f5e0a8fad081dd3e618ee36b280d820cb13e01'
 
 

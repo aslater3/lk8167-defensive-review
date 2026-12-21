@@ -20,7 +20,7 @@ from unicorn.arm_const import (
 )
 
 ROOT = Path(__file__).resolve().parent
-LK = Path('../rea-analysis/lidar2022-lk-payload.bin')
+LK = Path('binaries/lidar2022-lk-payload.bin')
 OUT = ROOT / 'generated/real-sink-alignment-audit.json'
 LK_SHA = '6d71f9b522bf2954f3a57137c9f5e0a8fad081dd3e618ee36b280d820cb13e01'
 V20_SHA = '41d96818154397a0519067c0a918e97a7005d275899b8d1ee4ad71ad75873c54'

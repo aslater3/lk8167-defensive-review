@@ -37,7 +37,7 @@ from unicorn.arm_const import (
 
 ROOT = Path(__file__).resolve().parent
 IMAGE_PATH = Path(
-    "../rea-analysis/lidar2022-lk-payload.bin"
+    'binaries/lidar2022-lk-payload.bin'
 )
 IMAGE_BASE = 0x41E00000
 EXPECTED_IMAGE_SHA256 = (

@@ -1,6 +1,6 @@
 
 import json, hashlib
-LK_PATH = '../rea-analysis/lidar2022-lk-payload.bin'
+LK_PATH = 'binaries/lidar2022-lk-payload.bin'
 LK_SHA256 = '6d71f9b522bf2954f3a57137c9f5e0a8fad081dd3e618ee36b280d820cb13e01'
 OUT = 'generated/lidar-fill-chunk-write-primitive.json'
 S = 0x41E51560

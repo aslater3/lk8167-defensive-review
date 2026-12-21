@@ -78,8 +78,20 @@ This repo is sanitized for public review:
 
 Binary artifacts (LK, expdb captures, diagnostic builds) are retained as-is.
 
+## Committed binaries
+
+| File | SHA-256 | Notes |
+|------|---------|-------|
+| `binaries/lk_a.bin` | `c28c41a4…` | LIDAR unit LK container (1 MiB) |
+| `binaries/lidar2022-lk-payload.bin` | `6d71f9b5…` | LK payload used by verifiers (207 KB) |
+| `binaries/lk_payload.bin` | `ad322bf2…` | Payload extracted from `images/lidar/lk_a.bin` |
+
+The verifiers reference `binaries/lidar2022-lk-payload.bin` (hash `6d71f9b5…`).
+This is the LK payload from the original cupcake research; it is the binary
+against which the disassembly and verifiers were developed.
+
 ## Provenance
 
 Source repo: `lk8167-audit` (internal, Dec 2026).
-Target binary: `lidar-diag-lk_a.bin` from the LIDAR unit's `lk_a` partition.
+Target binary: `lidar2022-lk-payload.bin` — LK payload from the LIDAR unit.
 Build system: ARM GCC (arm-none-eabi), Thumb-2, little-endian.

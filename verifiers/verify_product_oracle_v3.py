@@ -31,7 +31,7 @@ ERROR_STRING = 0x41E2E380
 SWITCH_TRAMPOLINE = 0x41E22091
 USB_IRQ = 0x68
 USB_ISR = 0x41E12F20
-STOCK = Path("../rea-analysis/lidar2022-lk-payload.bin")
+STOCK = Path('binaries/lidar2022-lk-payload.bin')
 STOCK_SHA256 = "6d71f9b522bf2954f3a57137c9f5e0a8fad081dd3e618ee36b280d820cb13e01"
 
 

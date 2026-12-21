@@ -7,7 +7,7 @@ from unicorn.arm_const import (UC_ARM_REG_SP, UC_ARM_REG_PC, UC_ARM_REG_LR,
                                UC_ARM_REG_R4, UC_ARM_REG_R5, UC_ARM_REG_R6, UC_ARM_REG_R7,
                                UC_ARM_REG_R8, UC_ARM_REG_R9, UC_ARM_REG_R10, UC_ARM_REG_R11)
 
-LK = '../rea-analysis/lidar2022-lk-payload.bin'
+LK = 'binaries/lidar2022-lk-payload.bin'
 LK_SHA = '6d71f9b522bf2954f3a57137c9f5e0a8fad081dd3e618ee36b280d820cb13e01'
 blob = Path(LK).read_bytes()
 assert hashlib.sha256(blob).hexdigest() == LK_SHA, 'LK hash mismatch'

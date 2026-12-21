@@ -12,7 +12,7 @@ from capstone import CS_ARCH_ARM, CS_MODE_ARM, CS_MODE_THUMB, Cs
 from capstone.arm import ARM_OP_IMM
 
 ROOT = Path(__file__).resolve().parent
-LK = Path('../rea-analysis/lidar2022-lk-payload.bin')
+LK = Path('binaries/lidar2022-lk-payload.bin')
 GEOMETRY = ROOT / 'generated/lidar-bootstrap-hole-sparse-placement.json'
 REPORT = ROOT / 'generated/lidar-abort-stack-eligibility.json'
 BASE = 0x41E00000

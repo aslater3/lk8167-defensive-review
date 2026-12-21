@@ -38,7 +38,7 @@ def register_state(uc):
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / 'generated/zero-callback-real-usb.json'
 MANIFEST_PATH = ROOT / 'generated/zero-callback-oracle-manifest.json'
-LK = Path('../rea-analysis/lidar2022-lk-payload.bin')
+LK = Path('binaries/lidar2022-lk-payload.bin')
 LK_SHA = '6d71f9b522bf2954f3a57137c9f5e0a8fad081dd3e618ee36b280d820cb13e01'
 
 blob = LK.read_bytes()

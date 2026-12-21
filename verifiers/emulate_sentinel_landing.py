@@ -24,7 +24,7 @@ from unicorn import (Uc, UC_ARCH_ARM, UC_MODE_THUMB, UC_HOOK_CODE,
 from unicorn.arm_const import UC_ARM_REG_SP, UC_ARM_REG_CPSR, UC_ARM_REG_PC
 from capstone import Cs, CS_ARCH_ARM, CS_MODE_ARM, CS_MODE_THUMB
 
-LK_PATH = "../rea-analysis/lidar2022-lk-payload.bin"
+LK_PATH = 'binaries/lidar2022-lk-payload.bin'
 BASE = 0x41E00000
 MAP_SIZE = 0x80000
 MAP_END = BASE + MAP_SIZE

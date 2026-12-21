@@ -10,7 +10,7 @@ import hashlib
 import json
 from pathlib import Path
 
-LK = Path('../rea-analysis/lidar2022-lk-payload.bin')
+LK = Path('binaries/lidar2022-lk-payload.bin')
 LK_SHA256 = '6d71f9b522bf2954f3a57137c9f5e0a8fad081dd3e618ee36b280d820cb13e01'
 BASE = 0x41E00000
 REPORT = Path(__file__).resolve().parent / 'generated/lidar-fastboot-stack-order.json'

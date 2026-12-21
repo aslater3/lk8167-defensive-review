@@ -23,7 +23,7 @@ OUT = GENERATED / 'zero-callback-transport-faults.json'
 QUEUE_REPORT = GENERATED / 'real-usb-queue.json'
 DEFAULT_REPORT = GENERATED / 'zero-callback-real-usb.json'
 DEFAULT_REPORT_SHA256 = 'caa50c31a2f7ce902d809de5135f364129dd2a9e8ed03a7f433cd2a7c237c35d'
-LK = Path('../rea-analysis/lidar2022-lk-payload.bin')
+LK = Path('binaries/lidar2022-lk-payload.bin')
 LK_SHA256 = '6d71f9b522bf2954f3a57137c9f5e0a8fad081dd3e618ee36b280d820cb13e01'
 BASE_ADDRESS = 0x41E00000
 

@@ -12,7 +12,7 @@ from pathlib import Path
 
 BASE = 0x41E00000
 ROOT = Path(__file__).resolve().parent
-LK = Path("../rea-analysis/lidar2022-lk-payload.bin")
+LK = Path('binaries/lidar2022-lk-payload.bin')
 ATTESTATION = ROOT / "expdb-runs/20261214T232349Z-readonly-boot-diagnosis/transport/exact-unit-attestation.json"
 LOWER_REPORT = ROOT / "generated/lidar-sparse-dataflow-and-lower-write.json"
 OUT = ROOT / "generated/lidar-existing-capacity-and-region-bound.json"

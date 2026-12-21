@@ -37,7 +37,7 @@ def register_state(uc):
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / 'generated/zero-callback-oracle-verification.json'
 MANIFEST_PATH = ROOT / 'generated/zero-callback-oracle-manifest.json'
-LK = Path('../rea-analysis/lidar2022-lk-payload.bin')
+LK = Path('binaries/lidar2022-lk-payload.bin')
 REGISTER = ROOT / 'RESEARCH-REGISTER.md'
 STATUS = ROOT / 'EXEC-PROOF-STATUS.md'
 LK_SHA = '6d71f9b522bf2954f3a57137c9f5e0a8fad081dd3e618ee36b280d820cb13e01'
