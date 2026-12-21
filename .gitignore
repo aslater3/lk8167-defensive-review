@@ -6,7 +6,7 @@ lk_a_full.bin
 payload.bin
 cupcake-lk-payload.bin
 *.lk_b.bin
-generated/
+
 recovery-runs/
 
 # Python
@@ -18,3 +18,8 @@ __pycache__/
 # pins their hashes):
 !images/
 !images/**
+
+
+# verifier output (build artifact)
+generated/
+!generated/.gitkeep
