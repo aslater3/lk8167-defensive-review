@@ -75,7 +75,6 @@ static int tests_passed = 0;
     tests_run++; \
     if (!(cond)) { \
         printf("  FAIL: %s\n", msg); \
-        tests_passed++; \
     } else { \
         printf("  PASS: %s\n", msg); \
         tests_passed++; \

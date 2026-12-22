@@ -43,7 +43,7 @@ extern void  free(void *ptr);
  * Patched FILL chunk allocation.
  *
  * Returns:
- *   - Valid pointer to zeroed buffer of at least blk_sz bytes.
+ *   - Valid pointer to buffer of at least blk_sz bytes (uninitialized).
  *   - NULL if blk_sz is invalid or allocation fails.
  *
  * The caller must check for NULL before writing. A NULL return means
