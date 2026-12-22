@@ -125,6 +125,20 @@ static void test_reject_zero(void)
     ASSERT(alloc_count == 0, "blk_sz=0: no allocation attempted");
 }
 
+static void test_reject_unaligned(void)
+{
+    reset();
+    /* blk_sz not divisible by 4 — must be rejected before allocation */
+    void *p = alloc_fill_chunk(0xFF);
+    ASSERT(p == NULL, "blk_sz=0xFF: rejected (not divisible by 4)");
+    ASSERT(alloc_count == 0, "blk_sz=0xFF: no allocation attempted");
+
+    reset();
+    p = alloc_fill_chunk(7);
+    ASSERT(p == NULL, "blk_sz=7: rejected (not divisible by 4)");
+    ASSERT(alloc_count == 0, "blk_sz=7: no allocation attempted");
+}
+
 static void test_reject_wrap(void)
 {
     reset();
@@ -167,7 +181,7 @@ static void test_fill_bounded(void)
 
     /* Fill with a known pattern */
     size_t written = fill_chunk_write(p, 0x100, 0xDEADBEEF);
-    ASSERT(written == 0x100, "fill_chunk_write: writes exactly blk_sz & ~3 bytes");
+    ASSERT(written == 0x100, "fill_chunk_write: returns exactly blk_sz");
 
     /* Verify the buffer was actually written */
     uint32_t *words = (uint32_t *)p;
@@ -191,13 +205,20 @@ static void test_fill_bounded(void)
 static void test_fill_alignment(void)
 {
     reset();
-    /* blk_sz not a multiple of 4 — should still work (truncated) */
-    void *p = alloc_fill_chunk(0xFF);
-    ASSERT(p != NULL, "blk_sz=0xFF: allocation succeeds");
+    /* blk_sz must be divisible by 4 (enforced by alloc_fill_chunk).
+     * Verify fill_chunk_write writes exactly blk_sz bytes for a valid size. */
+    void *p = alloc_fill_chunk(0x100);
+    ASSERT(p != NULL, "blk_sz=0x100: allocation succeeds");
     if (!p) return;
 
-    size_t written = fill_chunk_write(p, 0xFF, 0x42);
-    ASSERT(written == 0xFC, "blk_sz=0xFF: writes 0xFC bytes (0xFF & ~3)");
+    size_t written = fill_chunk_write(p, 0x100, 0x42);
+    ASSERT(written == 0x100, "blk_sz=0x100: writes exactly 0x100 bytes");
+
+    /* Verify the buffer was filled correctly */
+    uint32_t *words = (uint32_t *)p;
+    ASSERT(words[0] == 0x42 && words[0x100/4 - 1] == 0x42,
+           "blk_sz=0x100: all words filled with 0x42");
+
     free(p);
 }
 
@@ -209,6 +230,7 @@ int main(void)
     test_normal_large();
     test_large_valid();
     test_reject_zero();
+    test_reject_unaligned();
     test_reject_wrap();
     test_reject_max();
     test_reject_oversized();

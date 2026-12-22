@@ -11,9 +11,10 @@
  *
  * Fix:
  *   1. Reject blk_sz == 0 (explicit validation against parser behavior).
- *   2. Reject blk_sz > MAX_FILL_BLOCK (supported resource limit).
- *   3. Reject blk_sz > 0xFFFFFFC0 (rounding overflow guard).
- *   4. Return NULL on allocation failure (stops processing before fill).
+ *   2. Reject blk_sz % 4 != 0 (word-aligned block accounting).
+ *   3. Reject blk_sz > MAX_FILL_BLOCK (supported resource limit).
+ *   4. Reject blk_sz > 0xFFFFFFC0 (rounding overflow guard).
+ *   5. Return NULL on allocation failure (stops processing before fill).
  *
  * The MAX_FILL_BLOCK limit ensures the allocator's internal overhead
  * (+12 bytes metadata, alignment rounding) cannot wrap.
@@ -59,6 +60,12 @@ void *alloc_fill_chunk(uint32_t blk_sz)
     if (blk_sz == 0)
         return NULL;
 
+    /* Reject unaligned: block size must be divisible by four.
+     * The FILL handler writes words; a non-multiple-of-4 size would
+     * silently truncate and violate sparse-image block accounting. */
+    if (blk_sz % 4 != 0)
+        return NULL;
+
     /* Reject wrap: blk_sz + 0x3f must not overflow u32.
      * This guards the rounding operation itself. */
     if (blk_sz > 0xFFFFFFC0u)
@@ -78,7 +85,7 @@ void *alloc_fill_chunk(uint32_t blk_sz)
     if (!buf)
         return NULL;
 
-    /* The caller will write (blk_sz & ~3) bytes.
+    /* The caller will write blk_sz bytes (blk_sz % 4 == 0 enforced above).
      * alloc_sz >= blk_sz is guaranteed by the rounding.
      * The allocator adds its own metadata internally. */
     return buf;
@@ -87,18 +94,20 @@ void *alloc_fill_chunk(uint32_t blk_sz)
 /*
  * FILL chunk write loop.
  *
- * Writes (blk_sz & ~3) bytes of fill_value V to the allocated buffer.
- * The buffer must be at least blk_sz bytes (caller's responsibility).
+ * Requires blk_sz != 0 and blk_sz % 4 == 0 (enforced by alloc_fill_chunk).
+ * Writes blk_sz bytes of fill_value V to the allocated buffer.
  *
- * Returns the number of bytes written (always blk_sz & ~3 on success).
+ * Returns the number of bytes written (exactly blk_sz on success).
+ * The caller must verify the return value equals blk_sz before issuing
+ * the corresponding storage write.
  */
 size_t fill_chunk_write(void *buf, uint32_t blk_sz, uint32_t V)
 {
     uint32_t *p = (uint32_t *)buf;
-    uint32_t count = (blk_sz & ~3u) / 4;  /* number of 32-bit words */
+    uint32_t count = blk_sz / 4;  /* number of 32-bit words */
 
     for (uint32_t i = 0; i < count; i++)
         p[i] = V;
 
-    return count * 4;
+    return blk_sz;
 }
