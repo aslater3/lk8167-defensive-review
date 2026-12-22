@@ -142,7 +142,22 @@ static void test_reject_unaligned(void)
 static void test_reject_wrap(void)
 {
     reset();
-    void *p = alloc_fill_chunk(0xFFFFFFC1);
+    /* Aligned values that exceed the rounding-wrap guard.
+     * 0xFFFFFFC0 is the last value where blk_sz + 0x3f fits in u32.
+     * 0xFFFFFFC4 and 0xFFFFFFFC are aligned (>0) but still > 0xFFFFFFC0,
+     * so they exercise the wrap guard (not the alignment guard). */
+    void *p = alloc_fill_chunk(0xFFFFFFC4);
+    ASSERT(p == NULL, "blk_sz=0xFFFFFFC4: rejected (would wrap, aligned)");
+    ASSERT(alloc_count == 0, "blk_sz=0xFFFFFFC4: no allocation attempted");
+
+    reset();
+    p = alloc_fill_chunk(0xFFFFFFFC);
+    ASSERT(p == NULL, "blk_sz=0xFFFFFFFC: rejected (would wrap, aligned)");
+    ASSERT(alloc_count == 0, "blk_sz=0xFFFFFFFC: no allocation attempted");
+
+    /* Also keep the original unaligned wrap cases for completeness */
+    reset();
+    p = alloc_fill_chunk(0xFFFFFFC1);
     ASSERT(p == NULL, "blk_sz=0xFFFFFFC1: rejected (would wrap)");
     ASSERT(alloc_count == 0, "blk_sz=0xFFFFFFC1: no allocation attempted");
 }
@@ -150,7 +165,15 @@ static void test_reject_wrap(void)
 static void test_reject_max(void)
 {
     reset();
-    void *p = alloc_fill_chunk(0xFFFFFFFF);
+    /* Aligned max-u32 case: 0xFFFFFFFC is divisible by 4.
+     * Exercises the wrap guard with a valid-alignment input. */
+    void *p = alloc_fill_chunk(0xFFFFFFFC);
+    ASSERT(p == NULL, "blk_sz=0xFFFFFFFC: rejected (max aligned, still wraps)");
+    ASSERT(alloc_count == 0, "blk_sz=0xFFFFFFFC: no allocation attempted");
+
+    /* Original unaligned case */
+    reset();
+    p = alloc_fill_chunk(0xFFFFFFFF);
     ASSERT(p == NULL, "blk_sz=0xFFFFFFFF: rejected");
     ASSERT(alloc_count == 0, "blk_sz=0xFFFFFFFF: no allocation attempted");
 }
@@ -158,8 +181,16 @@ static void test_reject_max(void)
 static void test_reject_oversized(void)
 {
     reset();
-    /* Just above MAX_FILL_BLOCK */
-    void *p = alloc_fill_chunk(MAX_FILL_BLOCK + 1);
+    /* Aligned value just above MAX_FILL_BLOCK.
+     * 0x40000004 is divisible by 4, so it passes the alignment guard
+     * and exercises the resource-limit guard directly. */
+    void *p = alloc_fill_chunk(MAX_FILL_BLOCK + 4);
+    ASSERT(p == NULL, "blk_sz=MAX+4: rejected (over resource limit, aligned)");
+    ASSERT(alloc_count == 0, "blk_sz=MAX+4: no allocation attempted");
+
+    /* Original unaligned case */
+    reset();
+    p = alloc_fill_chunk(MAX_FILL_BLOCK + 1);
     ASSERT(p == NULL, "blk_sz=MAX+1: rejected (over resource limit)");
     ASSERT(alloc_count == 0, "blk_sz=MAX+1: no allocation attempted");
 }
